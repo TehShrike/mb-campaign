@@ -39,3 +39,13 @@ These tables use 2d12 rolls to generate improvisational prompts by combining res
 **[The Meteor Knight](knights in this campaign/Jessicas knight – The Meteor Knight.md)** (Jessica): **Star Fall** - no fall damage, shockwave on landing from 12ft+. Moon oil makes objects weightless. Passion: Authenticity (revealing truth at bad times). Knighted by The Moonlit Seer (glowing being, only exists under moonlight).
 
 **[The Owl Knight](knights in this campaign/Jethros knight – The Owl Knight.md)** (Jethro): **Arboreal Archive** - read tree memories by touching them. Sack of books with random knowledge. Passion: Alertness (spotting ambushes). Knighted by The Screaming Seer (just screams, occasionally scribbles prophecies).
+
+## Active Myths
+
+**[The Toad](myths in this campaign/The Toad.md)**: Fat lord building a castle. Gives cursed gifts (apple pie → deathly sleep, froghelm → loss of speech, etc.). Charming voice, served by warty guards led by Jabeck. Pet is Blotch, a sad monstrous slug who wants freedom.
+
+**[The Lion](myths in this campaign/The Lion.md)**: Belliore, King of All Beasts, comes to peacefully claim the Seat of Power. All beasts bow to him but he loathes them. Can speak but resents it. **Weaknesses**: hates wheels, terrified by fire/cockerels/stinging beasts, venom is lethal. Potter Niefib knows how to defeat him.
+
+**[The Underworld](myths in this campaign/The Underworld.md)**: Dark reflection of the world beneath ours. Fast travel to distant places but requires tolls (silver or blood). Shrouded Guides are the gatekeepers - if you slay one, two more emerge from darkness. Without a Guide, exit leads to distant Realm. Coldswords ignore metal armor but shatter in daylight.
+
+**[The Sprite](myths in this campaign/The Sprite.md)**: Wrundl, "Old Girl o' the Pond" - water fey who appears as old woman with child's voice/movement. Falls intensely in love, grants ANY object from past/present/future to her beloved, then forgets them entirely and wants the gift back. Creates watery beings from drowned people who long for her forgotten love.
