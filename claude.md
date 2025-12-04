@@ -49,3 +49,28 @@ These tables use 2d12 rolls to generate improvisational prompts by combining res
 **[The Underworld](myths in this campaign/The Underworld.md)**: Dark reflection of the world beneath ours. Fast travel to distant places but requires tolls (silver or blood). Shrouded Guides are the gatekeepers - if you slay one, two more emerge from darkness. Without a Guide, exit leads to distant Realm. Coldswords ignore metal armor but shatter in daylight.
 
 **[The Sprite](myths in this campaign/The Sprite.md)**: Wrundl, "Old Girl o' the Pond" - water fey who appears as old woman with child's voice/movement. Falls intensely in love, grants ANY object from past/present/future to her beloved, then forgets them entirely and wants the gift back. Creates watery beings from drowned people who long for her forgotten love.
+
+## Random Encounter Generation
+
+See **[random encounters.md](random encounters.md)** for examples.
+
+**FORMAT FOR TABLE USE** - must be readable and improvisable in under 5 seconds:
+- Opening hook in italics (one sentence showing how they initiate contact)
+- Bullet points for follow-up details
+- All sections use: **Bold starter.** then bullet points
+- Description, Knows, Wants, and any special sections follow this pattern
+
+**STRUCTURE**:
+- Stats first (VIG, CLA, SPI, GD, Armor, weapons)
+- Physical description with personality hooks
+- What they know (often connects to active Myths)
+- What they want (creates complications/hooks)
+- Special items, secrets, or mechanics if relevant
+
+**PRINCIPLES**:
+- Connect to active Myths when possible (they know rumors, have evidence, or were affected)
+- Clear motivations that can pull Knights into complications
+- Grounded but strange (fits medieval tone with weird elements)
+- Can become recurring characters based on Knight interactions
+- Include concrete items or information Knights can use
+- Diverse social classes (merchants, hermits, craftspeople, warriors, pilgrims, etc.)
