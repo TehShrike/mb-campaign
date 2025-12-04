@@ -4,7 +4,7 @@ Ignore the files in the "pdfs" directory unless explicitly asked to.  The real i
 
 ## World Tone & Setting
 
-Full rules: <Mythic_Bastionland_rules.md>
+Full rules: [Mythic_Bastionland_rules.md](Mythic_Bastionland_rules.md)
 
 **THE REALM**: The world is fractured into petty Realms, each ruled from a Seat of Power. Smaller Holdings are walled settlements tended by Vassals, guarded by Knights. Most that lies between is wilderness - cold misten hills where beasts witsome and fell roam.
 
